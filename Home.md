@@ -26,6 +26,6 @@ Example of how to generate a set of data, process it, then free it.
 
 **Important note:** After including the FastNoise SIMD files in your project set C++ code generation to use /arch:AVX(2) only on FastNoiseSIMD_avx2.cpp, or remove "#define FN_COMPILE_AVX2" from FastNoiseSIMD.h to not compile AVX2 support.
 
-Note: If the size of the Z dimension in a requested noise set is a multiple of 8, there is a slight performance boost
+Note: The size of the Z dimension must be above 8 and if it is a multiple of 8, there is a slight performance boost
 
 More documentation coming soon...
