@@ -21,7 +21,7 @@ FMA3
 
 ##Performance Comparisons
 
-Timing are averages of time taken for 1 million iterations on a single thread using default noise settings. 
+Timings below are average milliseconds for 1 million iterations on a single thread using default noise settings. 
 
 CPU: i7 4790k @ 4.0Ghz
 
@@ -37,5 +37,3 @@ Compiler: MSVC v140 x64
 | Simplex Fractal  | 19.91                 | 38.65                   | 46.21                 | 369.10                    |
 | White Noise      | 0.47                  | 0.69                    | 1.28                  | 1.05                      |
 | Cellular         | 31.42                 | 72.33                   | 69.12                 | 484.91                    |
-
-Measurements are in ms
