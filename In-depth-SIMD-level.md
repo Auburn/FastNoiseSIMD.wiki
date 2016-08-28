@@ -37,3 +37,5 @@ Compiler: MSVC v140 x64
 | Simplex Fractal  | 19.91                 | 38.65                   | 46.21                 | 369.10                    |
 | White Noise      | 0.47                  | 0.69                    | 1.28                  | 1.05                      |
 | Cellular         | 31.42                 | 72.33                   | 69.12                 | 484.91                    |
+
+Measurements are in ms
