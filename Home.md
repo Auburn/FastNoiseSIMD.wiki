@@ -28,4 +28,4 @@ Example of how to generate a set of data, process it, then free it.
 
 Note: The size of the Z dimension must be above 8 and if it is a multiple of 8, there is a slight performance boost
 
-More documentation coming soon...
+[Noise settings documentation](https://github.com/Auburns/FastNoiseSIMD/wiki/Noise-Settings)
