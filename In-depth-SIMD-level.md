@@ -19,21 +19,30 @@ FMA3
 - Intel Haswell - Q2 2013
 - AMD Piledriver - 2012
 
+AVX512
+- Not available to consumers yet
+
 ##Performance Comparisons
 
-Timings below are average milliseconds for 1 million iterations on a single thread using default noise settings. 
+Timings below are x1000 ns to generate 32x32x32 points of noise.
 
-CPU: i7 4790k @ 4.0Ghz
+- CPU: Intel Xeon Skylake @ 2.0Ghz
+- Compiler: Intel 17.0 x64
 
-Compiler: MSVC v140 x64
+| Noise Type      | AVX512 | AVX2 | SSE4.1 | SSE2  |
+|-----------------|--------|------|--------|-------|
+| White Noise     | 9      | 13   | 23     | 69    |
+| Value           | 110    | 147  | 327    | 760   |
+| Value Fractal   | 365    | 474  | 1108   | 2595  |
+| Perlin          | 167    | 334  | 624    | 1021  |
+| Perlin Fractal  | 534    | 1045 | 2015   | 3174  |
+| Simplex         | 173    | 338  | 592    | 732   |
+| Simplex Fractal | 513    | 1121 | 1793   | 2242  |
+| Cellular        | 1055   | 1406 | 3299   | 4024  |
+| Cubic           | 1001   | 1349 | 2586   | 5672  |
+| Cubic Fractal   | 2880   | 4043 | 7778   | 17035 |
+| CF Sampled 1    | 695    | 720  | 1308   | 2669  |
+| CF Sampled 2    | 181    | 172  | 298    | 502   |
+| CF Sampled 3    | 119    | 101  | 135    | 170   |
 
-| Noise Type       | FastNoise SIMD - AVX2 | FastNoise SIMD - SSE4.1 | FastNoise SIMD - SSE2 | FastNoise SIMD - Fallback |
-|------------------|-----------------------|-------------------------|-----------------------|---------------------------|
-| Value            | 4.12                  | 8.06                    | 11.17                 | 54.83                     |
-| Value Fractal    | 12.22                 | 24.76                   | 34.42                 | 171.47                    |
-| Gradient         | 7.68                  | 13.34                   | 17.87                 | 133.10                    |
-| Gradient Fractal | 21.54                 | 39.93                   | 54.55                 | 411.29                    |
-| Simplex          | 7.03                  | 12.54                   | 14.58                 | 118.87                    |
-| Simplex Fractal  | 19.91                 | 38.65                   | 46.21                 | 369.10                    |
-| White Noise      | 0.47                  | 0.69                    | 1.28                  | 1.05                      |
-| Cellular         | 31.42                 | 72.33                   | 69.12                 | 484.91                    |
+CF (Cubic Fractal) Sampled {sampling level}: Comparison of performance increases with different levels of sampling
