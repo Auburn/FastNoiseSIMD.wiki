@@ -27,6 +27,8 @@ Possible noise types:
 * SimplexFractal
 * WhiteNoise
 * Cellular
+* Cubic
+* CubicFractal
 
 ---
 `void SetAxisScales(float xScale, float yScale, float zScale)`
