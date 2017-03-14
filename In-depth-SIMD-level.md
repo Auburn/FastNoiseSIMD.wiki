@@ -1,4 +1,4 @@
-##CPU instruction support
+## CPU instruction support
 SSE2
 - Intel Pentium 4 - 2001
 - AMD Opteron/Athlon - 2003
@@ -22,7 +22,7 @@ FMA3
 AVX512
 - Not available to consumers yet
 
-##Performance Comparisons
+## Performance Comparisons
 
 Timings below are x1000 ns to generate 32x32x32 points of noise.
 
