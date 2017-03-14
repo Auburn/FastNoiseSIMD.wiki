@@ -1,4 +1,4 @@
-#Getting Started
+# Getting Started
 Setup [Compiler Settings](https://github.com/Auburns/FastNoiseSIMD/wiki/Compiler-Settings)
 
 Since SIMD functions work by processing multiple values at once this library functions by returning sets of data rather than single values. A set is returned in the form of a pointer to an array of floats.
