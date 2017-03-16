@@ -24,7 +24,7 @@ AVX512
 
 ## Performance Comparisons
 
-Timings below are x1000 ns to generate 32x32x32 points of noise.
+Timings below are x1000 ns to generate 32x32x32 points of noise on a single thread.
 
 - CPU: Intel Xeon Skylake @ 2.0Ghz
 - Compiler: Intel 17.0 x64
