@@ -31,18 +31,18 @@ Timings below are x1000 ns to generate 32x32x32 points of noise on a single thre
 
 | Noise Type      | AVX512 | AVX2 | SSE4.1 | SSE2  | FastNoise | FastNoise 2D |
 |-----------------|--------|------|--------|-------|-----------|--------------|
-| White Noise     | 9      | 13   | 22     | 69    | 141       | 111          |
-| Value           | 101    | 160  | 337    | 797   | 635       | 364          |
-| Value Fractal   | 322    | 511  | 1074   | 2451  | 2006      | 1091         |
-| Perlin          | 152    | 342  | 605    | 986   | 964       | 476          |
-| Perlin Fractal  | 475    | 1060 | 1902   | 2999  | 3111      | 1472         |
-| Simplex         | 157    | 340  | 580    | 732   | 1189      | 875          |
-| Simplex Fractal | 480    | 1045 | 1780   | 2251  | 2776      | 2589         |
-| Cellular        | 984    | 1472 | 3202   | 4079  | 2933      | 1074         |
-| Cubic           | 899    | 1393 | 2652   | 5957  | 2933      | 872          |
-| Cubic Fractal   | 2811   | 4255 | 8021   | 17905 | 9250      | 2755         |
-| CF Sampled 1    | 494    | 730  | 1321   | 2805  |           |              |
-| CF Sampled 2    | 96     | 176  | 282    | 503   |           |              |
-| CF Sampled 3    | 41     | 96   | 132    | 171   |           |              |
+| White Noise     | 7      | 9    | 16     | 29    | 141       | 111          |
+| Value           | 92     | 152  | 324    | 436   | 642       | 361          |
+| Value Fractal   | 290    | 476  | 1035   | 1362  | 2061      | 1101         |
+| Perlin          | 147    | 324  | 592    | 795   | 1002      | 473          |
+| Perlin Fractal  | 453    | 989  | 1818   | 2420  | 3209      | 1493         |
+| Simplex         | 129    | 294  | 548    | 604   | 1194      | 883          |
+| Simplex Fractal | 399    | 895  | 1689   | 1839  | 2880      | 2589         |
+| Cellular        | 851    | 1283 | 2679   | 2959  | 2979      | 1074         |
+| Cubic           | 615    | 952  | 1970   | 3516  | 2979      | 858          |
+| Cubic Fractal   | 1860   | 2873 | 5957   | 10604 | 9583      | 2849         |
+| CF Sampled 1    | 360    | 537  | 1011   | 1708  |           |              |
+| CF Sampled 2    | 76     | 146  | 235    | 340   |           |              |
+| CF Sampled 3    | 37     | 90   | 123    | 142   |           |              |
 
 CF (Cubic Fractal) Sampled {sampling level}: Comparison of performance increases with different levels of sampling
