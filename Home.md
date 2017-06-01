@@ -26,6 +26,6 @@ Example of how to generate a set of data, process it, then free it.
 
     FastNoiseSIMD::FreeNoiseSet(noiseSet);
 
-Note: The size of the Z dimension must be above 8 and if it is a multiple of 8, there is a slight performance boost
+Note: If the size of the Z dimension is a multiple of 8 there is a slight performance boost
 
 [Noise settings documentation](https://github.com/Auburns/FastNoiseSIMD/wiki/Noise-Settings)
