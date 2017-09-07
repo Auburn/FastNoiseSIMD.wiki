@@ -7,6 +7,8 @@ Example of how to generate a set of data, process it, then free it.
 
     #include "FastNoiseSIMD.h"
 
+...
+
     FastNoiseSIMD* myNoise = FastNoiseSIMD::NewFastNoiseSIMD();
     
     // Get a set of 16 x 16 x 16 Simplex Fractal noise
